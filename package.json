@@ -1,0 +1,13 @@
+{
+  "name": "kfupm-study",
+  "version": "2.0.0",
+  "private": true,
+  "description": "خطة القدرات والتحصيلي — تطبيق ويب تقدمي يعمل دون إنترنت",
+  "type": "commonjs",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "sync-server": "node server/sync-server.mjs",
+    "test": "node test/core.test.mjs && node test/server.test.mjs",
+    "test:e2e": "python3 test/e2e.py"
+  }
+}
